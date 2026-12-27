@@ -6,13 +6,13 @@ export const metadata: Metadata = {
   description:
     'What DSA is: history, politics, and figures often searched with it—AOC, Bernie Sanders, Hasan Piker—with accurate member vs ally vs commentator context. LibertyGuard protest & democracy tools.',
   alternates: {
-    canonical: 'https://libertyguard.app/dsa',
+    canonical: 'https://liberty-guard-website.vercel.app/dsa',
   },
   openGraph: {
     title: 'DSA / Democratic Socialists of America | LibertyGuard',
     description:
       'Factual DSA primer plus public figures people associate with democratic socialism—and LibertyGuard tools for protests, rights, and democracy monitoring.',
-    url: 'https://libertyguard.app/dsa',
+    url: 'https://liberty-guard-website.vercel.app/dsa',
   },
 }
 

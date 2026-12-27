@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Activism Resources & Guides – LibertyGuard Blog",
   description: "Essential guides for activists and organizers: protest safety tips, legal rights information, community organizing strategies, and democracy protection resources. Stay informed and stay safe.",
   keywords: "activism guides, protest safety tips, legal rights for activists, community organizing, democracy protection resources, protest organizer guides, civil rights information",
+  alternates: { canonical: 'https://liberty-guard-website.vercel.app/blog' },
 };
 
 export default function BlogPage() {

@@ -1,5 +1,9 @@
 import Link from 'next/link';
 
+export const metadata = {
+  alternates: { canonical: 'https://liberty-guard-website.vercel.app/legal-disclaimer' },
+};
+
 export default function LegalDisclaimer() {
   return (
     <div className="min-h-screen bg-climate-black text-climate-cream">

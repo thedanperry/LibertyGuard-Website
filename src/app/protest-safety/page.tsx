@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   description: "Complete guide to protest safety, civil rights, and legal protections. Learn your rights, what to bring, how to document arrests, and emergency protocols. Not legal advice.",
   keywords: "protest safety, protest guide, know your rights, civil rights, police encounters, protest checklist, emergency beacon, documentation, legal rights, protest organizer",
   alternates: {
-    canonical: 'https://libertyguard.app/protest-safety',
+    canonical: 'https://liberty-guard-website.vercel.app/protest-safety',
   },
   openGraph: {
     title: "Protest Safety Guide | LibertyGuard",
     description: "Gear, exits, arrest protocol, and Emergency Beacon habits for peaceful assembly. Educational only; not legal advice.",
-    url: 'https://libertyguard.app/protest-safety',
+    url: 'https://liberty-guard-website.vercel.app/protest-safety',
   },
 };
 

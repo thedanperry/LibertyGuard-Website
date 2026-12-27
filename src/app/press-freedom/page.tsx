@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Press Freedom Under Pressure — Why Independent Media Matters",
   description: "Press freedom as democratic infrastructure: intimidation, access fights, and public-interest reporting—plus how LibertyGuard tracks press-related democracy threats.",
   alternates: {
-    canonical: 'https://libertyguard.app/press-freedom',
+    canonical: 'https://liberty-guard-website.vercel.app/press-freedom',
   },
   openGraph: {
     title: "Press Freedom | LibertyGuard",
     description: "Press freedom as democratic infrastructure: intimidation, access fights, and public-interest reporting—plus how LibertyGuard tracks press-related democracy threats.",
-    url: 'https://libertyguard.app/press-freedom',
+    url: 'https://liberty-guard-website.vercel.app/press-freedom',
   },
 }
 

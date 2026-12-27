@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Authoritarianism Explained — Warning Signs & Civic Defense",
   description: "A factual primer on authoritarian patterns—norm erosion, loyalist capture, speech chill—and civic defense tools in LibertyGuard: alerts, democracy scoring, rights guides.",
   alternates: {
-    canonical: 'https://libertyguard.app/authoritarianism',
+    canonical: 'https://liberty-guard-website.vercel.app/authoritarianism',
   },
   openGraph: {
     title: "Authoritarianism | LibertyGuard",
     description: "A factual primer on authoritarian patterns—norm erosion, loyalist capture, speech chill—and civic defense tools in LibertyGuard: alerts, democracy scoring, rights guides.",
-    url: 'https://libertyguard.app/authoritarianism',
+    url: 'https://liberty-guard-website.vercel.app/authoritarianism',
   },
 }
 

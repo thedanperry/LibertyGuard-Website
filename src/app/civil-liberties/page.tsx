@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Civil Liberties Explained — Speech, Privacy, Due Process",
   description: "A sharp primer on U.S. civil liberties—speech, assembly, privacy, due process—and how LibertyGuard helps you track threats and keep rights guides offline.",
   alternates: {
-    canonical: 'https://libertyguard.app/civil-liberties',
+    canonical: 'https://liberty-guard-website.vercel.app/civil-liberties',
   },
   openGraph: {
     title: "Civil Liberties | LibertyGuard",
     description: "A sharp primer on U.S. civil liberties—speech, assembly, privacy, due process—and how LibertyGuard helps you track threats and keep rights guides offline.",
-    url: 'https://libertyguard.app/civil-liberties',
+    url: 'https://liberty-guard-website.vercel.app/civil-liberties',
   },
 }
 

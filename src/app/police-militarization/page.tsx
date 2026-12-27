@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Police Militarization — Gear, Doctrine & Accountability",
   description: "What police militarization means: surplus equipment, crowd-control doctrine, and accountability debates—with protest safety links and LibertyGuard field tools.",
   alternates: {
-    canonical: 'https://libertyguard.app/police-militarization',
+    canonical: 'https://liberty-guard-website.vercel.app/police-militarization',
   },
   openGraph: {
     title: "Police Militarization | LibertyGuard",
     description: "What police militarization means: surplus equipment, crowd-control doctrine, and accountability debates—with protest safety links and LibertyGuard field tools.",
-    url: 'https://libertyguard.app/police-militarization',
+    url: 'https://liberty-guard-website.vercel.app/police-militarization',
   },
 }
 

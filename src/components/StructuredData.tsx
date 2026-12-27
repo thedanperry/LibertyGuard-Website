@@ -31,12 +31,12 @@ export function StructuredData() {
       "Democracy health dashboard tracking civil rights and free speech"
     ],
     "screenshot": [
-      "https://libertyguard.app/screenshots/LibertyGuard_Screenshot1.png",
-      "https://libertyguard.app/screenshots/LibertyGuard_Screenshot2.png",
-      "https://libertyguard.app/screenshots/LibertyGuard_Screenshot3.png",
-      "https://libertyguard.app/screenshots/LibertyGuard_Screenshot4.png"
+      "https://liberty-guard-website.vercel.app/screenshots/LibertyGuard_Screenshot1.png",
+      "https://liberty-guard-website.vercel.app/screenshots/LibertyGuard_Screenshot2.png",
+      "https://liberty-guard-website.vercel.app/screenshots/LibertyGuard_Screenshot3.png",
+      "https://liberty-guard-website.vercel.app/screenshots/LibertyGuard_Screenshot4.png"
     ],
-    "url": "https://libertyguard.app",
+    "url": "https://liberty-guard-website.vercel.app",
     "publisher": {
       "@type": "Organization",
       "name": "LibertyGuard"

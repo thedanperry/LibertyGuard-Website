@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Protests & Peaceful Assembly — Rights, Safety, Coordination",
   description: "How peaceful protest works in practice: First Amendment basics, safety protocols, documentation, and LibertyGuard tools for maps, beacons, and message generation.",
   alternates: {
-    canonical: 'https://libertyguard.app/protests',
+    canonical: 'https://liberty-guard-website.vercel.app/protests',
   },
   openGraph: {
     title: "Protests | LibertyGuard",
     description: "How peaceful protest works in practice: First Amendment basics, safety protocols, documentation, and LibertyGuard tools for maps, beacons, and message generation.",
-    url: 'https://libertyguard.app/protests',
+    url: 'https://liberty-guard-website.vercel.app/protests',
   },
 }
 

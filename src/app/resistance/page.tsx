@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Resistance Hub — Organizing, Mutual Aid & Civic Pushback",
   description: "Practical resistance hub for civic defense: organizing tools, protest coordination, offline guides, encrypted messaging, and rights documentation—tied to LibertyGuard features.",
   alternates: {
-    canonical: 'https://libertyguard.app/resistance',
+    canonical: 'https://liberty-guard-website.vercel.app/resistance',
   },
   openGraph: {
     title: "Resistance Hub | LibertyGuard",
     description: "Practical resistance hub for civic defense: organizing tools, protest coordination, offline guides, encrypted messaging, and rights documentation—tied to LibertyGuard features.",
-    url: 'https://libertyguard.app/resistance',
+    url: 'https://liberty-guard-website.vercel.app/resistance',
   },
 }
 

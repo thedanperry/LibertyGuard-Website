@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   description: "Comprehensive guide to your constitutional rights during protests, police encounters, and arrests. Learn your First Amendment rights, what to say, what not to say, and how to document everything. Not legal advice.",
   keywords: "know your rights, first amendment rights, civil rights, police encounters, arrest rights, constitutional rights, legal aid, protest rights, fourth amendment, fifth amendment, right to remain silent, legal representation",
   alternates: {
-    canonical: 'https://libertyguard.app/know-your-rights',
+    canonical: 'https://liberty-guard-website.vercel.app/know-your-rights',
   },
   openGraph: {
     title: "Know Your Rights | LibertyGuard",
     description: "Constitutional rights during protests and police encounters—speech, silence, counsel, recording. Educational only; not legal advice.",
-    url: 'https://libertyguard.app/know-your-rights',
+    url: 'https://liberty-guard-website.vercel.app/know-your-rights',
   },
 };
 

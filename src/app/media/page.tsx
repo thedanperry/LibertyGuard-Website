@@ -8,13 +8,13 @@ export const metadata: Metadata = {
   description:
     'Featured media in the LibertyGuard app Archives: Democracy Now!, Pod Save America, Hasan Piker, Majority Report, ACLU, EFF, and more. Not affiliated—open them in-app.',
   alternates: {
-    canonical: 'https://libertyguard.app/media',
+    canonical: 'https://liberty-guard-website.vercel.app/media',
   },
   openGraph: {
     title: 'Media Archives | LibertyGuard',
     description:
       'Browse the progressive news, podcasts, and rights channels featured in LibertyGuard Media/Archives.',
-    url: 'https://libertyguard.app/media',
+    url: 'https://liberty-guard-website.vercel.app/media',
   },
 }
 

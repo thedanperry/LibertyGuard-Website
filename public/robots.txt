@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://libertyguard.app/sitemap.xml
+Sitemap: https://liberty-guard-website.vercel.app/sitemap.xml

@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Terms of Service – LibertyGuard Activism App",
   description: "LibertyGuard terms of service: usage terms, subscription terms, and user agreement for the democracy protection and activism app. Read our complete terms.",
   keywords: "LibertyGuard terms of service, app terms, subscription terms, activism app agreement, user terms",
+  alternates: { canonical: 'https://liberty-guard-website.vercel.app/terms' },
 };
 
 export default function TermsPage() {
@@ -221,8 +222,8 @@ export default function TermsPage() {
             <h2 className="text-2xl font-bold text-climate-red mb-4">Contact Information</h2>
             <p className="text-lg leading-relaxed">
               For questions about these Terms, contact us at{' '}
-              <a href="mailto:support@libertyguard.app" className="text-climate-red hover:underline font-bold">
-                support@libertyguard.app
+              <a href="mailto:support@watchtowersurvivalpro.com" className="text-climate-red hover:underline font-bold">
+                support@watchtowersurvivalpro.com
               </a>
             </p>
             <p className="text-sm text-climate-cream opacity-75 mt-2">

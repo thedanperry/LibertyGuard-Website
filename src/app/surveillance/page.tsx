@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Surveillance State Risks — Cameras, Data & Civil Rights",
   description: "How modern surveillance works—CCTV, phone data, face recognition, data brokers—and practical privacy habits. LibertyGuard emphasizes local-first design and offline guides.",
   alternates: {
-    canonical: 'https://libertyguard.app/surveillance',
+    canonical: 'https://liberty-guard-website.vercel.app/surveillance',
   },
   openGraph: {
     title: "Surveillance | LibertyGuard",
     description: "How modern surveillance works—CCTV, phone data, face recognition, data brokers—and practical privacy habits. LibertyGuard emphasizes local-first design and offline guides.",
-    url: 'https://libertyguard.app/surveillance',
+    url: 'https://liberty-guard-website.vercel.app/surveillance',
   },
 }
 

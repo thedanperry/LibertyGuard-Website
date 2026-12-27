@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Project 2025 Explained — Policy Blueprint, Facts & Context",
   description: "A careful factual overview of Project 2025 as a published policy blueprint: what it is, who authored related materials, and why civic watchers track it—plus LibertyGuard monitoring tools.",
   alternates: {
-    canonical: 'https://libertyguard.app/project-2025',
+    canonical: 'https://liberty-guard-website.vercel.app/project-2025',
   },
   openGraph: {
     title: "Project 2025 | LibertyGuard",
     description: "A careful factual overview of Project 2025 as a published policy blueprint: what it is, who authored related materials, and why civic watchers track it—plus LibertyGuard monitoring tools.",
-    url: 'https://libertyguard.app/project-2025',
+    url: 'https://liberty-guard-website.vercel.app/project-2025',
   },
 }
 

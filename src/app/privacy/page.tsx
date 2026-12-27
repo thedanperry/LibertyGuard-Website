@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Privacy Policy – LibertyGuard: Zero Data Selling, AES-256 Encryption",
   description: "LibertyGuard privacy policy: AES-256 encryption, local-first storage, zero data selling. Built for activists facing surveillance. Your data stays on your device. Read our complete privacy commitment.",
   keywords: "LibertyGuard privacy policy, activist app privacy, encrypted messaging privacy, zero data selling, AES-256 encryption, surveillance protection, privacy-first app",
+  alternates: { canonical: 'https://liberty-guard-website.vercel.app/privacy' },
 };
 
 export default function PrivacyPage() {
@@ -147,7 +148,7 @@ export default function PrivacyPage() {
               If you have questions about this Privacy Policy or our data practices, contact us at:
             </p>
             <p className="text-lg mt-4">
-              <strong>Email:</strong> <a href="mailto:support@libertyguard.app" className="text-climate-red hover:underline">support@libertyguard.app</a>
+              <strong>Email:</strong> <a href="mailto:support@watchtowersurvivalpro.com" className="text-climate-red hover:underline">support@watchtowersurvivalpro.com</a>
             </p>
           </section>
 

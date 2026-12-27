@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Voting Rights — Access, Integrity & Democratic Participation",
   description: "Voting rights basics: access, election administration, and integrity debates grounded in law and reporting—plus LibertyGuard tools for civic awareness and organizing.",
   alternates: {
-    canonical: 'https://libertyguard.app/voting-rights',
+    canonical: 'https://liberty-guard-website.vercel.app/voting-rights',
   },
   openGraph: {
     title: "Voting Rights | LibertyGuard",
     description: "Voting rights basics: access, election administration, and integrity debates grounded in law and reporting—plus LibertyGuard tools for civic awareness and organizing.",
-    url: 'https://libertyguard.app/voting-rights',
+    url: 'https://liberty-guard-website.vercel.app/voting-rights',
   },
 }
 

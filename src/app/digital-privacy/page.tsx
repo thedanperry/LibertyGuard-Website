@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Digital Privacy Guide — Phones, Encryption & Protest Hygiene",
   description: "Practical digital privacy for activists and citizens: device searches, encryption, backups, and protest phone hygiene—aligned with LibertyGuard’s local-first design.",
   alternates: {
-    canonical: 'https://libertyguard.app/digital-privacy',
+    canonical: 'https://liberty-guard-website.vercel.app/digital-privacy',
   },
   openGraph: {
     title: "Digital Privacy | LibertyGuard",
     description: "Practical digital privacy for activists and citizens: device searches, encryption, backups, and protest phone hygiene—aligned with LibertyGuard’s local-first design.",
-    url: 'https://libertyguard.app/digital-privacy',
+    url: 'https://liberty-guard-website.vercel.app/digital-privacy',
   },
 }
 

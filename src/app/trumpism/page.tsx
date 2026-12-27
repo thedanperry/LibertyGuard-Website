@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Trumpism Explained — Movement Politics, Facts & Attribution",
   description: "A careful, attributed overview of Trumpism as a political movement—rhetoric, coalitions, and democratic-norm debates—plus LibertyGuard tools for tracking related civic threats.",
   alternates: {
-    canonical: 'https://libertyguard.app/trumpism',
+    canonical: 'https://liberty-guard-website.vercel.app/trumpism',
   },
   openGraph: {
     title: "Trumpism | LibertyGuard",
     description: "A careful, attributed overview of Trumpism as a political movement—rhetoric, coalitions, and democratic-norm debates—plus LibertyGuard tools for tracking related civic threats.",
-    url: 'https://libertyguard.app/trumpism',
+    url: 'https://liberty-guard-website.vercel.app/trumpism',
   },
 }
 

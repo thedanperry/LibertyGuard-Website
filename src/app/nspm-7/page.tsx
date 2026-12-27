@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "NSPM-7 Explained — National Security Presidential Memos",
   description: "What NSPM-style national security presidential memoranda are, why civic watchers track them, and how LibertyGuard helps monitor democracy and overreach signals.",
   alternates: {
-    canonical: 'https://libertyguard.app/nspm-7',
+    canonical: 'https://liberty-guard-website.vercel.app/nspm-7',
   },
   openGraph: {
     title: "NSPM-7 | LibertyGuard",
     description: "What NSPM-style national security presidential memoranda are, why civic watchers track them, and how LibertyGuard helps monitor democracy and overreach signals.",
-    url: 'https://libertyguard.app/nspm-7',
+    url: 'https://liberty-guard-website.vercel.app/nspm-7',
   },
 }
 

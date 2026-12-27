@@ -18,11 +18,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${item.title} — Featured in LibertyGuard Media`,
     description: `${item.description} Featured in LibertyGuard Archives (not affiliated). Open Democracy Health, alerts, and rights guides in the app.`,
-    alternates: { canonical: `https://libertyguard.app/media/${item.slug}` },
+    alternates: { canonical: `https://liberty-guard-website.vercel.app/media/${item.slug}` },
     openGraph: {
       title: `${item.title} | LibertyGuard Media`,
       description: item.description,
-      url: `https://libertyguard.app/media/${item.slug}`,
+      url: `https://liberty-guard-website.vercel.app/media/${item.slug}`,
     },
   }
 }

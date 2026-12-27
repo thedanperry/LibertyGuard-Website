@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Government Overreach — When Power Skips the Brakes",
   description: "What government overreach looks like in practice: emergency powers, surveillance creep, speech chill, and how LibertyGuard tracks democracy threats and rights pressure.",
   alternates: {
-    canonical: 'https://libertyguard.app/government-overreach',
+    canonical: 'https://liberty-guard-website.vercel.app/government-overreach',
   },
   openGraph: {
     title: "Government Overreach | LibertyGuard",
     description: "What government overreach looks like in practice: emergency powers, surveillance creep, speech chill, and how LibertyGuard tracks democracy threats and rights pressure.",
-    url: 'https://libertyguard.app/government-overreach',
+    url: 'https://liberty-guard-website.vercel.app/government-overreach',
   },
 }
 

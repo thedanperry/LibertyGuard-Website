@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "LibertyGuard Features – Real-Time Threat Alerts, Secure Messaging & Activism Tools",
   description: "Complete feature list for LibertyGuard activism app: real-time threat intelligence, encrypted messaging, protest coordination, emergency beacon, legal rights guides, and democracy health monitoring. All tools work offline.",
   keywords: "activism app features, threat alerts, secure messaging, protest coordination, emergency beacon, legal rights app, democracy monitoring, encrypted chat, organizer tools, protest safety features",
+  alternates: { canonical: 'https://liberty-guard-website.vercel.app/features' },
 };
 
 export default function FeaturesPage() {

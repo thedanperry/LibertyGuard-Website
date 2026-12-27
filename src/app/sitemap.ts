@@ -6,14 +6,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date()
 
   const exploreEntries = ALL_EXPLORE_LINKS.map((link) => ({
-    url: `https://libertyguard.app${link.href}`,
+    url: `https://liberty-guard-website.vercel.app${link.href}`,
     lastModified,
     changeFrequency: (link.changeFrequency ?? 'monthly') as 'monthly' | 'weekly' | 'yearly',
     priority: link.priority ?? 0.7,
   }))
 
   const mediaEntries = MEDIA_ITEMS.map((item) => ({
-    url: `https://libertyguard.app/media/${item.slug}`,
+    url: `https://liberty-guard-website.vercel.app/media/${item.slug}`,
     lastModified,
     changeFrequency: 'monthly' as const,
     priority: 0.6,
@@ -21,19 +21,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     {
-      url: 'https://libertyguard.app',
+      url: 'https://liberty-guard-website.vercel.app',
       lastModified,
       changeFrequency: 'weekly',
       priority: 1,
     },
     {
-      url: 'https://libertyguard.app/features',
+      url: 'https://liberty-guard-website.vercel.app/features',
       lastModified,
       changeFrequency: 'monthly',
       priority: 0.9,
     },
     {
-      url: 'https://libertyguard.app/blog',
+      url: 'https://liberty-guard-website.vercel.app/blog',
       lastModified,
       changeFrequency: 'weekly',
       priority: 0.8,
@@ -41,19 +41,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...exploreEntries,
     ...mediaEntries,
     {
-      url: 'https://libertyguard.app/privacy',
+      url: 'https://liberty-guard-website.vercel.app/privacy',
       lastModified,
       changeFrequency: 'yearly',
       priority: 0.3,
     },
     {
-      url: 'https://libertyguard.app/terms',
+      url: 'https://liberty-guard-website.vercel.app/terms',
       lastModified,
       changeFrequency: 'yearly',
       priority: 0.3,
     },
     {
-      url: 'https://libertyguard.app/legal-disclaimer',
+      url: 'https://liberty-guard-website.vercel.app/legal-disclaimer',
       lastModified,
       changeFrequency: 'yearly',
       priority: 0.3,

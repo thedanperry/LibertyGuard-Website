@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "Democracy Hub — Health Checks, Threats & Civic Defense",
   description: "LibertyGuard democracy hub: how democratic norms erode, how to track threats, and tools for civic defense—alerts, Freedom Check, and offline rights guides.",
   alternates: {
-    canonical: 'https://libertyguard.app/democracy',
+    canonical: 'https://liberty-guard-website.vercel.app/democracy',
   },
   openGraph: {
     title: "Democracy Hub | LibertyGuard",
     description: "LibertyGuard democracy hub: how democratic norms erode, how to track threats, and tools for civic defense—alerts, Freedom Check, and offline rights guides.",
-    url: 'https://libertyguard.app/democracy',
+    url: 'https://liberty-guard-website.vercel.app/democracy',
   },
 }
 

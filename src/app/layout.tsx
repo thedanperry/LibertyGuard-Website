@@ -24,11 +24,11 @@ export const metadata: Metadata = {
     title: "LibertyGuard – Real-Time Threat Alerts & Activism Toolkit",
     description: "Defend democracy with real-time threat alerts, secure encrypted messaging, protest coordination, and legal rights protection. Download LibertyGuard – free 7-day trial.",
     type: "website",
-    url: "https://libertyguard.app",
+    url: "https://liberty-guard-website.vercel.app",
     siteName: "LibertyGuard",
     images: [
       {
-        url: "https://libertyguard.app/images/libertyguard-logo.png",
+        url: "https://liberty-guard-website.vercel.app/images/libertyguard-logo.png",
         width: 1200,
         height: 630,
         alt: "LibertyGuard - Democracy Protection & Resistance App",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "LibertyGuard – Activism Alerts & Secure Organizing Tools",
     description: "Real-time threat alerts, secure messaging, and civil rights resources for activists. Defend democracy – download free.",
-    images: ["https://libertyguard.app/images/libertyguard-logo.png"],
+    images: ["https://liberty-guard-website.vercel.app/images/libertyguard-logo.png"],
   },
   icons: {
     icon: '/libertyguard-icon-new.png',
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     apple: '/libertyguard-icon-new.png',
   },
   alternates: {
-    canonical: "https://libertyguard.app",
+    canonical: "https://liberty-guard-website.vercel.app",
   },
 };
 

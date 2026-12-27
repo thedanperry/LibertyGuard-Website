@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   title: "FOIA Guide — Using the Freedom of Information Act",
   description: "How FOIA works for journalists, organizers, and citizens: requests, exemptions, appeals—and why paper trails matter for accountability. Ties to LibertyGuard civic tools.",
   alternates: {
-    canonical: 'https://libertyguard.app/foia',
+    canonical: 'https://liberty-guard-website.vercel.app/foia',
   },
   openGraph: {
     title: "FOIA | LibertyGuard",
     description: "How FOIA works for journalists, organizers, and citizens: requests, exemptions, appeals—and why paper trails matter for accountability. Ties to LibertyGuard civic tools.",
-    url: 'https://libertyguard.app/foia',
+    url: 'https://liberty-guard-website.vercel.app/foia',
   },
 }
 
